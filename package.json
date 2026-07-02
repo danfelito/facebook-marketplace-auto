@@ -1,0 +1,17 @@
+{
+  "name": "facebook-marketplace-auto",
+  "version": "1.0.0",
+  "description": "Automatización de publicaciones en Facebook Marketplace con Playwright",
+  "main": "src/publish.js",
+  "scripts": {
+    "login": "node src/login.js",
+    "publish": "node src/publish.js",
+    "test": "node src/test-login.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "dotenv": "^16.4.5"
+  },
+  "keywords": ["facebook", "marketplace", "automation"],
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+# Entornos
+.env
+.env.local
+session.json
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
